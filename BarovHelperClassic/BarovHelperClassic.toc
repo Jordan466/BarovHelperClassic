@@ -1,0 +1,8 @@
+## Interface: 11404
+## Title: BarovHelperClassic
+## Notes: Model comparison helper for the Barov achievement
+## Author: You
+## Version: 1.0
+## SavedVariables: BarovHelperSettings
+
+BarovHelperClassic.lua
